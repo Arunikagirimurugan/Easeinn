@@ -1,0 +1,111 @@
+/* General Layout */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #fff8e1;
+}
+
+/* Container for entire page */
+.home-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Header Styling */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #ffeb3b;
+  padding: 15px 40px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #333;
+}
+
+.auth-links a,
+.logout-btn {
+  margin-left: 20px;
+  font-weight: 500;
+  text-decoration: none;
+  background-color: #fbc02d;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  color: #333;
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+
+.auth-links a:hover,
+.logout-btn:hover {
+  background-color: #fdd835;
+  transform: scale(1.05);
+}
+
+/* Welcome Section */
+.welcome {
+  padding: 30px 40px;
+  text-align: center;
+  color: #444;
+}
+
+.welcome h2:first-of-type {
+  font-size: 1.8rem;
+  color: #2e7d32;
+}
+
+.welcome h2:last-of-type {
+  font-size: 1.6rem;
+  margin-top: 10px;
+}
+
+.welcome h3 {
+  font-weight: normal;
+  color: #616161;
+  margin-top: 10px;
+}
+
+/* Options Grid */
+.main-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 40px 20px;
+  gap: 30px;
+}
+
+/* Option Card Styling */
+.option-card {
+  width: 200px;
+  background-color: #fff9c4;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  text-align: center;
+  padding: 20px;
+  transition: all 0.3s ease-in-out;
+}
+
+.option-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.option-image {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+  margin-bottom: 15px;
+}
+
+.option-label {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #5d4037;
+}

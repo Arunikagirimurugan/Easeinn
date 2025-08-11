@@ -1,0 +1,68 @@
+.vacancy-container {
+  padding: 30px;
+  background-color: #fff9c4;
+}
+
+.vacancy-title {
+  font-size: 28px;
+  margin-bottom: 25px;
+  text-align: center;
+  color: #2c3e50;
+}
+
+.room-type-section {
+  margin-bottom: 40px;
+}
+
+.room-type-heading {
+  font-size: 22px;
+  margin: 15px 0;
+  color: #1a1a1a;
+  border-left: 5px solid #001f3f;
+  padding-left: 10px;
+}
+
+.room-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center; 
+}
+
+.room-card {
+  background: rgb(113, 242, 128);
+  border: 1px solid #1e1d1d;
+  border-radius: 12px;
+  border-width: medium;
+  
+  padding: 20px;
+  width: 250px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  color: black;
+}
+
+.room-card.full {
+  background-color: #fff59d;
+  border: 1px solid #070705;
+  box-shadow: 0 2px 6px rgba(68, 68, 68, 0.1);
+  border-width:medium;
+}
+
+.book-btn {
+  margin-top: 10px;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  color: #fff;
+}
+
+.book-btn.available {
+  background-color: #0069d9;
+}
+
+.book-btn.disabled {
+  background-color: #aaa;
+  cursor: not-allowed;
+}

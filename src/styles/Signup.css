@@ -1,0 +1,102 @@
+/* Signup.css */
+.signup-bg {
+  min-height: 100vh;
+  background: linear-gradient(to right, #ffecd2, #fcb69f);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Segoe UI', sans-serif;
+  padding: 20px;
+}
+
+.signup-card {
+  background: white;
+  padding: 40px 30px;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 450px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.sub-heading {
+  font-size: 20px;
+  color: #444;
+  margin-bottom: 5px;
+  text-align: center;
+}
+
+.main-heading {
+  font-size: 28px;
+  color: #222;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.dot {
+  color: #fbc02d;
+}
+
+.member-text {
+  font-size: 14px;
+  text-align: center;
+  margin-bottom: 25px;
+  color: #666;
+}
+
+.login-link {
+  color: #fbc02d;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+.input-group label {
+  font-size: 14px;
+  margin-bottom: 5px;
+  color: #555;
+}
+
+.input-group input {
+  padding: 10px 15px; /* Added horizontal padding */
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+  width: 100%;
+  box-sizing: border-box; /* Ensures padding doesn't overflow */
+  transition: border 0.3s;
+}
+
+
+.input-group input:focus {
+  border-color: #fbc02d;
+}
+
+.btn-group {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.create-btn {
+  flex: 1;
+  padding: 10px;
+  margin: 5px;
+  background-color:#fbc02d;
+  border: none;
+  color: white;
+  font-size: 15px;
+  font-weight: 500;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.create-btn:hover {
+  background-color: #f4dc72;
+}

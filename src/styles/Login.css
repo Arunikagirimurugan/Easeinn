@@ -1,0 +1,123 @@
+/* src/styles/Login.css */
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #fff8e1;
+}
+
+.login-bg {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background-color: #fff8e1;
+}
+
+.login-card {
+  background-color: #fff9c4;
+  padding: 40px 30px;
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+  width: 400px;
+  text-align: center;
+}
+
+.sub-heading {
+  font-size: 14px;
+  color: #616161;
+  margin-bottom: 5px;
+}
+
+.main-heading {
+  font-size: 26px;
+  font-weight: bold;
+  color: #2e7d32;
+  margin-bottom: 8px;
+}
+
+.dot {
+  color: #5d4037;
+}
+
+.member-text {
+  font-size: 14px;
+  color: #444;
+  margin-bottom: 25px;
+}
+
+.login-link {
+  color: #f57f17;
+  font-weight: bold;
+  cursor: pointer;
+  margin-left: 5px;
+}
+
+.login-link:hover {
+  text-decoration: underline;
+}
+
+.input-group {
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.input-group label {
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 5px;
+  display: block;
+  color: #5d4037;
+}
+
+.input-group input {
+  padding: 10px 15px; /* Added horizontal padding */
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+  width: 100%;
+  box-sizing: border-box; /* Ensures padding doesn't overflow */
+  transition: border 0.3s;
+}
+
+
+.input-group input:focus {
+  outline: none;
+  border-color: #fbc02d;
+}
+
+.input-wrapper {
+  position: relative;
+}
+
+.toggle-btn {
+  position: absolute;
+  top: 50%;
+  right: 10px;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-group {
+  margin-top: 25px;
+}
+
+.create-btn {
+  width: 100%;
+  padding: 12px;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  background-color: #fbc02d;
+  color: #333;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.create-btn:hover {
+  background-color: #f4dc72;
+  transform: scale(1.03);
+}

@@ -1,0 +1,62 @@
+.leave-container {
+  max-width: 600px;
+  margin: 40px auto;
+  background: #fffef2; /* soft white-yellow background */
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.leave-container h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #b07b00; /* warm yellow-brown title */
+  font-size: 1.8rem;
+}
+
+.leave-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.leave-form label {
+  margin-bottom: 10px;
+  font-size: 1.1rem;
+  color: #444;
+}
+
+.leave-form input,
+.leave-form textarea {
+  width: 100%;
+  padding: 12px;
+  font-size: 1rem;
+  margin-top: 6px;
+  margin-bottom: 16px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  background-color: #fff; /* light white for input */
+  box-sizing: border-box;
+}
+
+.leave-form textarea {
+  resize: vertical;
+  height: 100px;
+}
+
+.leave-form button {
+  margin-top: 10px;
+  padding: 14px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  background-color: #f1c40f; /* yellow button */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.leave-form button:hover {
+  background-color: #d4ac0d;
+}

@@ -1,38 +1,196 @@
+/* Updated App.css with Dark Theme Consistent with Login/Signup */
+
 .App {
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #ffffff;
+  color: #e0e0f5;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
+.home-container {
+  display: flex;
+  background-color: #f6f6f8;
+  flex-direction: column;
   min-height: 100vh;
+}
+
+.header {
+  background-color: #14152a;
+  color: white;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.4);
+}
+
+.logo {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.auth-links a {
+  margin-left: 1rem;
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: 500;
+  border: 1px solid #3e3e5e;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.auth-links a:hover {
+  background-color: #dadfdf;
+  color: #000;
+}
+
+.main-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding: 3rem 2rem;
+  align-items: center;
+}
+
+.option-wrapper {
   display: flex;
   flex-direction: column;
   align-items: center;
+}
+
+.option-card {
+  width: 400px;
+  height: 400px;
+  background-color: #1c1e32;
+  border-radius: 12px;
+  padding: 1rem;
+  display: flex;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
+  align-items: center;
+  cursor: pointer;
+  transition: 0.3s ease;
+  border: 1px solid #2f2f4f;
+}
+
+.option-card:hover {
+  background-color: #2a2d45;
+  transform: scale(1.05);
+}
+
+.option-image {
+  width: 400px;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.option-label {
+  margin-top: 0.5rem;
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #e6e6f0;
+  text-align: center;
+}
+
+.input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input-wrapper input {
+  width: 100%;
+  padding: 10px 40px 10px 10px;
+  border: 1px solid #555;
+  border-radius: 4px;
+  background-color: #1c1e32;
+  color: #fff;
+}
+
+.toggle-btn {
+  position: absolute;
+  right: 10px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 5px;
+}
+
+.info-section {
+  
+  background-size: cover;
+  background-position: center;
+  padding: 4rem 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 2rem;
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
+.info-overlay {
+  background-color: rgba(0, 0, 0, 0.7);
+  padding: 2rem;
+  border-radius: 12px;
+  max-width: 800px;
+  text-align: center;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.info-overlay h2 {
+  margin-bottom: 1rem;
+  font-size: 2rem;
+  font-weight: bold;
+  color: #ffffff;
 }
+
+.info-overlay p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #d0d0e0;
+}
+
+.footer {
+  background-color: #14152a;
+  color: #aaa;
+  padding: 1rem;
+  text-align: center;
+  font-size: 0.9rem;
+  margin-top: auto;
+}
+
+.page-layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.page-content {
+  flex: 1;
+}
+.info-section1 {
+
+  
+  background-position: center;
+  padding: 4rem 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+.info-overlay1 {
+  background-color: rgba(0, 0, 0, 0.7);
+  padding: 2rem 3rem;
+  border-radius: 15px;
+  max-width: 900px;
+  text-align: center;
+  box-shadow: 0px 4px 25px rgba(0, 0, 0, 0.4);
+}
+
